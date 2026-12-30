@@ -1,5 +1,7 @@
 # Bulk Villager Trading — NeoForge + Fabric, MC 1.21.1 + 26.2 + 26.3 + 26.4
 
+[Download on Modrinth](https://modrinth.com/mod/bulk-trade) · [All projects](https://github.com/BackupBackupFede)
+
 Trade your whole stock with a merchant in a single shift-click.
 
 ## What it does (and doesn't)
@@ -63,3 +65,7 @@ Leftover payment in the slots is returned to your inventory when the menu closes
 ## License
 
 [MIT](LICENSE)
+
+---
+
+See also: [bulk-megapack](https://github.com/BackupBackupFede/bulk-megapack) · [emerald-reserve](https://github.com/BackupBackupFede/emerald-reserve)
